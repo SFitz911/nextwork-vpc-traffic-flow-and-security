@@ -1,0 +1,20 @@
+$ PATH=/workspace/nextwork-portfolio/.venv/bin:$PATH TF_PLUGIN_CACHE_DIR=/workspace/nextwork-portfolio/tf-plugin-cache ./local-test.sh
+
+Success! The configuration is valid.
+
+Apply complete! Resources: 7 added, 0 changed, 0 destroyed.
+igw_id = "igw-8a4bc09ff8b25c44d"
+public_subnet_id = "subnet-979fdf4cb8fff1f52"
+vpc_id = "vpc-4c1138175d5d379ef"
+web_sg_id = "sg-c199cfb5baffd2040"
+PASS: VPC CIDR is 10.0.0.0/16
+PASS: public subnet 10.0.0.0/24 in VPC
+PASS: public subnet auto-assigns public IPs
+PASS: IGW attached to VPC
+PASS: public subnet has its own route table
+PASS: default route 0.0.0.0/0 -> IGW
+PASS: SG allows HTTP 80 from anywhere
+PASS: custom NACL associated with public subnet
+ALL 8 CHECKS PASSED
+
+[exit code 0]
